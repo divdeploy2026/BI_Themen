@@ -1,0 +1,393 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Pressearbeit Stadt Schlüchtern 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~70ch) for argument, wider figure column for charts; evidence first, interpretation last */
+:root{
+  --bg:#f5f6f4; --surface:#ffffff; --fg:#1d2321; --muted:#5d6763; --line:#d9ddd9;
+  --accent:#0f5e57;            /* deep teal: city communication */
+  --signal:#c4471d;            /* kraftwerk highlight */
+  --critic:#6b4fa0;            /* critical voices */
+  --shade-a:#e9ece9; --shade-b:#f8e3d9; --shade-c:#e6e1f0;
+  --c-verkehr:#8a9a94; --c-service:#b4bdb9; --c-projekt:#0f5e57; --c-kultur:#5f9e95;
+  --c-jugend:#9cc3bb; --c-umwelt:#7aa36a; --c-bm:#d6a13a; --c-tegut:#4b6fa8; --c-kw:#c4471d;
+  --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#131816; --surface:#1b211f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2e3633;
+  --accent:#4fb3a7; --signal:#f07a4f; --critic:#a98be0;
+  --shade-a:#1e2523; --shade-b:#3a2419; --shade-c:#2a2538;
+  --c-verkehr:#6f7d78; --c-service:#525b58; --c-projekt:#3d9c90; --c-kultur:#6cb5aa;
+  --c-jugend:#a6d3ca; --c-umwelt:#8fbf7d; --c-bm:#e3b453; --c-tegut:#7d9fd6; --c-kw:#f07a4f;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#131816; --surface:#1b211f; --fg:#e6ebe8; --muted:#9aa5a0; --line:#2e3633;
+  --accent:#4fb3a7; --signal:#f07a4f; --critic:#a98be0;
+  --shade-a:#1e2523; --shade-b:#3a2419; --shade-c:#2a2538;
+  --c-verkehr:#6f7d78; --c-service:#525b58; --c-projekt:#3d9c90; --c-kultur:#6cb5aa;
+  --c-jugend:#a6d3ca; --c-umwelt:#8fbf7d; --c-bm:#e3b453; --c-tegut:#7d9fd6; --c-kw:#f07a4f;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+main{max-width:1000px;margin:0 auto}
+.prose{max-width:70ch}
+header{padding-block:48px 24px;border-bottom:2px solid var(--fg)}
+.eyebrow{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font:800 clamp(30px,5vw,48px)/1.08 var(--f-display);letter-spacing:-.01em;margin:10px 0 14px;text-wrap:balance}
+h2{font:700 24px/1.2 var(--f-display);margin:0 0 6px;text-wrap:balance}
+h3{font:700 16px/1.3 var(--f-display);margin:0 0 6px}
+p{margin:0 0 12px}
+.lede{font-size:17px;color:var(--fg)}
+.meta{font:400 12.5px/1.5 var(--f-mono);color:var(--muted)}
+section{padding-block:36px 8px;display:grid;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:24px}
+.kpi{background:var(--surface);padding:16px}
+.kpi b{display:block;font:800 32px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;color:var(--muted)}
+.kpi.sig b{color:var(--signal)}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+figure{margin:0;background:var(--surface);border:1px solid var(--line);padding:16px 16px 12px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.chart{width:100%;overflow-x:auto}
+.chart svg{display:block;min-width:640px;width:100%;height:auto}
+.chart svg text{fill:var(--muted);font:11px var(--f-mono)}
+.chart svg .lbl-strong{fill:var(--fg);font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.events{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:4px 20px;margin:10px 0 0;padding:0;list-style:none;font-size:13px}
+.events li{display:flex;gap:8px;min-width:0}
+.events .n{font:500 11px/18px var(--f-mono);min-width:18px;height:18px;text-align:center;border-radius:50%;color:var(--bg);flex:none}
+.n.city{background:var(--accent)} .n.opp{background:var(--critic)} .n.svv{background:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 11px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{font:500 12.5px var(--f-body);border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:5px 10px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.filters button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+tr.kw td{background:color-mix(in srgb,var(--signal) 9%,transparent)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.verdict{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:820px){.verdict{grid-template-columns:minmax(0,1fr)}}
+.verdict>div{background:var(--surface);border:1px solid var(--line);padding:16px;min-width:0}
+.verdict h3{display:flex;gap:8px;align-items:center}
+.tag{font:500 10.5px/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;border:1px solid currentColor}
+.tag.yes{color:var(--accent)} .tag.no{color:var(--signal)} .tag.alt{color:var(--muted)}
+ul.tight{margin:0;padding-left:18px} ul.tight li{margin-bottom:6px}
+a{color:var(--accent)}
+.src{font:400 12.5px/1.6 var(--f-mono);color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.bar{transition:opacity .15s}}
+</style>
+
+<main>
+<header>
+  <div class="eyebrow">Auswertung · Pressemitteilungen „Aktuelles aus Schlüchtern“ · Stand 15.12.2026</div>
+  <h1>Wie oft und worüber die Stadt Schlüchtern informiert</h1>
+  <p class="lede prose">Ausgewertet sind alle 201 Pressemitteilungen auf schluechtern.de, Schwerpunkt 2026. Die Seite zeigt, wie sich Takt und Themen verändert haben, seit die Stadt am 26. August 2026 das Energiekraftwerk angekündigt hat und seit sich ab dem 22. September die Bürgerinitiative formiert.</p>
+  <div class="kpis">
+    <div class="kpi"><b>73</b><span>Mitteilungen 2026 bis 15.12. (2025: 44)</span></div>
+    <div class="kpi"><b>3,1</b><span>pro Woche in der Kraftwerk-Phase 26.08.–21.09.</span></div>
+    <div class="kpi sig"><b>5 → 0</b><span>Kraftwerk-Mitteilungen bis 17.09., danach keine mehr</span></div>
+    <div class="kpi"><b>2,4</b><span>pro Woche seit 22.09. (gleiche Wochen 2025: 1,2)</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="prose">
+    <h2>Taktung 2026, Woche für Woche</h2>
+    <p>Jeder Balken ist eine Kalenderwoche, eingefärbt nach Thema. Die Kraftwerk-Mitteilungen sind orange. Die nummerierten Linien markieren Ereignisse rund um das Kraftwerk: blau die Stadt, violett Bürgerinitiative und Opposition, grau die Stadtverordnetenversammlung.</p>
+  </div>
+  <figure>
+    <div class="chart" id="weekly"></div>
+    <div class="legend" id="legend"></div>
+    <ul class="events" id="events"></ul>
+    <figcaption>Wochen ab Montag. Hintergrund: Phase A bis 25.08. (grau), Phase B Ankündigung und Werbung 26.08.–21.09. (orange), Phase C seit dem BI-Aufruf 22.09. (violett).</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Was sich nach dem 17. September geändert hat</h2>
+    <p>Bis 17.09. hat die Stadt fünf Mitteilungen zum Kraftwerk veröffentlicht, alle mit positiver Überschrift: „Große Chance für Schlüchtern“, „Es profitieren beide Kommunen“, „Wollen die Menschen mitnehmen“, „Breite Unterstützung für Energiekraftwerk“, „Der Anfang ist gemacht“. Sie sind im Schnitt <b>905 Wörter</b> lang, die übrigen Mitteilungen 2026 nur 328.</p>
+    <p>Seitdem ist keine Mitteilung mehr zum Kraftwerk erschienen. Erwähnt wird es nur noch in einem Satz über den „Kraftwerkraum“ bei „Frag doch mal die Stadt“ (01.10.). Unerwähnt blieben die Gründung der Bürgerinitiative, ihr Positionspapier, der BBB-Antrag auf einen Akteneinsichtsausschuss und die Gaskraftwerk-Kommission, über die die Stadtverordneten am 14.12. beraten haben Auch die Bilanz „Mehr als 50 Projekte“ zu zehn Jahren Möller vom 02.12. nennt das Kraftwerk nicht.</p>
+    <p>Die Zahl der Mitteilungen ist nach dem 17.09. nicht gesunken. Mit 2,4 pro Woche liegt sie mehr als doppelt so hoch wie in denselben Wochen 2025.</p>
+  </div>
+  <div class="two">
+    <figure>
+      <h3>Mitteilungen pro Woche, 2026 und 2025</h3>
+      <div class="chart" id="rate"></div>
+      <figcaption>Gleiche Kalenderfenster in beiden Jahren, damit Saisoneffekte wie Kalter Markt und Advent sich ausgleichen.</figcaption>
+    </figure>
+    <figure>
+      <h3>Themenmix je Phase 2026</h3>
+      <div class="chart" id="mix"></div>
+      <figcaption>Anteil der Mitteilungen je Kategorie. In Phase C kommen Tegut (4) und Innenstadt/Obertor neu hinzu, das Kraftwerk fällt weg.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Wer seit August über das Kraftwerk spricht</h2>
+    <p>Gegenprobe in der Lokalpresse: alle Kraftwerk-Artikel bei Vorsprung Online, nach Absender. Die Stadt bespielt das Thema bis Mitte September. Danach kommen die Beiträge fast nur noch von Bürgerinitiative und Opposition.</p>
+  </div>
+  <figure>
+    <div class="chart" id="voices"></div>
+    <figcaption>Quelle: 17 Artikel auf vorsprung-online.de (Rubrik Schlüchtern), 26.08.–03.12.2026. Hohler Kreis: Erwähnung ohne eigenes Thema.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Langfristiger Takt</h2>
+    <p>Mitteilungen pro Monat seit 2023. 2026 ist das bisher stärkste Jahr. Der Anstieg beginnt schon vor dem Kraftwerk: Januar bis August 2026 lagen mit 0,95 pro Woche etwa 46 % über dem Vorjahr (0,65).</p>
+  </div>
+  <figure>
+    <div class="chart" id="monthly"></div>
+    <figcaption>Grau 2023–2025, blau 2026 bis August, violett ab September 2026. Dezember 2026 nur bis 15.12. Ältere Jahre (2020–2022, 10 Mitteilungen) bietet die Webseite nur lückenhaft an und sind hier nicht gezeigt.</figcaption>
+  </figure>
+  <figure>
+    <h3>Themen je Jahr</h3>
+    <div class="chart" id="years"></div>
+  </figure>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Einordnung der These</h2>
+    <p>These: Seit die BI aktiv ist, lenkt die Informationspolitik der Stadt eher ab, als über das Kraftwerk zu informieren. Was die Zahlen dazu sagen und was nicht:</p>
+  </div>
+  <div class="verdict">
+    <div>
+      <h3><span class="tag yes">gestützt</span></h3>
+      <ul class="tight">
+        <li>Kraftwerk-Kommunikation endet abrupt am 17.09., fünf Tage vor dem BI-Aufruf, und kommt nicht wieder.</li>
+        <li>Die Stadt äußert sich nicht zu BI, Akteneinsichtsantrag und Kraftwerk-Kommission, obwohl das Thema politisch weiterläuft.</li>
+        <li>Gleichzeitig steigt der Gesamttakt auf das Doppelte des Vorjahres. Es wird also nicht weniger kommuniziert, nur über anderes.</li>
+        <li>Die Jubiläumsbilanz vom 02.12. lässt das größte laufende Vorhaben (750 Mio. €) weg.</li>
+      </ul>
+    </div>
+    <div>
+      <h3><span class="tag no">nicht belegt</span></h3>
+      <ul class="tight">
+        <li>Absicht lässt sich aus Zählungen nicht ablesen. Ob Themen gezielt gesetzt wurden, um abzulenken, zeigen die Daten nicht.</li>
+        <li>Der Anteil an Bürgermeister-Inszenierung steigt in Phase C nicht: Möller wird in 52 % der Mitteilungen genannt, vorher 47 %, in Phase B 92 %.</li>
+        <li>Der größte Block in Phase C sind Verkehrs- und Baustellenhinweise (9 von 29), also Pflichtinformation.</li>
+      </ul>
+    </div>
+    <div>
+      <h3><span class="tag alt">andere Erklärungen</span></h3>
+      <ul class="tight">
+        <li>Tegut-Verkauf an Migros/REWE (4 Mitteilungen) ist ein reales Versorgungsthema, das die Stadt nicht selbst gesetzt hat.</li>
+        <li>Kalter Markt, Obertor-Eröffnung und Möllers 10. Dienstjahr sind feste Termine im Herbst.</li>
+        <li>Seit dem Beschluss vom 07.09. laufen Prüfung und Grundstücksverhandlungen. Ohne neue Ergebnisse gibt es weniger zu melden, oder die Stadt wartet bewusst ab.</li>
+        <li>Der Takt war schon vor August 2026 rund 46 % höher als 2025. Ein Teil des Anstiegs hat also andere Ursachen als das Kraftwerk.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="prose">Belastbar formuliert: <b>Die Stadt hat das Kraftwerk aktiv beworben, solange es nur Zustimmung zu organisieren galt, und schweigt dazu, seit sich Widerstand organisiert. Die Pressearbeit insgesamt läuft im selben Zeitraum auf doppeltem Vorjahresniveau weiter.</b> Ob das Ablenkung ist, bleibt eine Wertung.</p>
+</section>
+
+<section>
+  <div class="prose">
+    <h2>Alle Mitteilungen 2026</h2>
+    <p>Filter nach Thema. Orange hinterlegt: Mitteilungen, die das Kraftwerk erwähnen.</p>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Thema filtern"></div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Datum</th><th>Titel</th><th>Thema</th><th class="num">Wörter</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="prose">
+  <h2>Methode und Quellen</h2>
+  <ul class="tight">
+    <li><b>Pressemitteilungen:</b> alle 201 Meldungen unter schluechtern.de › Rathaus & Politik › Aktuelles aus Schlüchtern, abgerufen am 15.12.2026, Ablage <code>quellen/Stadt/Presse/</code>. Vollständig ab 2023.</li>
+    <li><b>Kategorien:</b> jede Meldung von Hand nach Titel und Vorspann einer von neun Kategorien zugeordnet. Grenzfälle (z. B. Spielplatz = Stadtentwicklung, Schülertalk = Jugend) sind eine Ermessensentscheidung.</li>
+    <li><b>Phasen:</b> A 01.01.–25.08.2026 · B 26.08.–21.09.2026 (Ankündigung bis BI-Aufruf) · C 22.09.–15.12.2026. Vergleich mit denselben Kalenderfenstern 2025.</li>
+    <li><b>Ereignisse:</b> Amtsblatt 40/2026 (SVV 07.09., Prüfauftrag 19 : 7 : 4), Amtsblatt 48/2026 (Tagesordnung SVV 14.12.), Vorsprung Online (BI-Termine).</li>
+    <li><b>Wörter:</b> Fließtext ohne Metadaten und Bildunterschriften.</li>
+  </ul>
+</section>
+</main>
+
+<script>
+const DATA = {"phases": [{"k": "A", "label": "Jan – 25. Aug 2026", "n": 32, "days": 237, "perweek": 0.95, "cats": {"Verkehr & Baustellen": 12, "Bürgerservice & Bekanntmachungen": 6, "Bürgermeister, Bilanz & Bürgertalks": 1, "Stadtentwicklung & Projekte": 6, "Kultur, Feste & Tourismus": 2, "Jugend, Soziales & Ehrenamt": 5}, "kw": 0, "words": 312, "moeller": 15}, {"k": "B", "label": "26. Aug – 21. Sep 2026", "n": 12, "days": 27, "perweek": 3.11, "cats": {"Energiekraftwerk": 5, "Kultur, Feste & Tourismus": 1, "Bürgerservice & Bekanntmachungen": 1, "Verkehr & Baustellen": 3, "Stadtentwicklung & Projekte": 1, "Jugend, Soziales & Ehrenamt": 1}, "kw": 5, "words": 523, "moeller": 11}, {"k": "C", "label": "22. Sep – 15. Dez 2026", "n": 29, "days": 85, "perweek": 2.39, "cats": {"Kultur, Feste & Tourismus": 3, "Umwelt & Klima": 1, "Bürgermeister, Bilanz & Bürgertalks": 3, "Verkehr & Baustellen": 9, "Bürgerservice & Bekanntmachungen": 3, "Jugend, Soziales & Ehrenamt": 2, "Nahversorgung (Tegut)": 4, "Stadtentwicklung & Projekte": 4}, "kw": 1, "words": 364, "moeller": 15}, {"k": "A0", "label": "Jan – 25. Aug 2025", "n": 22, "days": 237, "perweek": 0.65, "cats": {"Umwelt & Klima": 2, "Bürgerservice & Bekanntmachungen": 7, "Kultur, Feste & Tourismus": 8, "Verkehr & Baustellen": 4, "Stadtentwicklung & Projekte": 1}, "kw": 0, "words": 222, "moeller": 4}, {"k": "B0", "label": "26. Aug – 21. Sep 2025", "n": 3, "days": 27, "perweek": 0.78, "cats": {"Kultur, Feste & Tourismus": 1, "Verkehr & Baustellen": 2}, "kw": 0, "words": 194, "moeller": 0}, {"k": "C0", "label": "22. Sep – 15. Dez 2025", "n": 14, "days": 85, "perweek": 1.15, "cats": {"Kultur, Feste & Tourismus": 7, "Stadtentwicklung & Projekte": 2, "Bürgerservice & Bekanntmachungen": 1, "Jugend, Soziales & Ehrenamt": 3, "Umwelt & Klima": 1}, "kw": 0, "words": 476, "moeller": 11}], "monthly": [["2023-01", 4], ["2023-02", 2], ["2023-03", 1], ["2023-04", 0], ["2023-05", 1], ["2023-06", 3], ["2023-07", 6], ["2023-08", 2], ["2023-09", 2], ["2023-10", 4], ["2023-11", 13], ["2023-12", 3], ["2024-01", 4], ["2024-02", 5], ["2024-03", 2], ["2024-04", 6], ["2024-05", 2], ["2024-06", 2], ["2024-07", 5], ["2024-08", 2], ["2024-09", 2], ["2024-10", 1], ["2024-11", 1], ["2024-12", 1], ["2025-01", 0], ["2025-02", 3], ["2025-03", 2], ["2025-04", 4], ["2025-05", 3], ["2025-06", 3], ["2025-07", 5], ["2025-08", 2], ["2025-09", 8], ["2025-10", 4], ["2025-11", 3], ["2025-12", 7], ["2026-01", 3], ["2026-02", 4], ["2026-03", 6], ["2026-04", 1], ["2026-05", 9], ["2026-06", 3], ["2026-07", 1], ["2026-08", 7], ["2026-09", 15], ["2026-10", 10], ["2026-11", 7], ["2026-12", 7]], "weekly": [["2025-12-29", {}], ["2026-01-05", {}], ["2026-01-12", {}], ["2026-01-19", {"V": 2, "S": 1}], ["2026-01-26", {}], ["2026-02-02", {"M": 1, "P": 1}], ["2026-02-09", {"P": 1}], ["2026-02-16", {"V": 1}], ["2026-02-23", {}], ["2026-03-02", {"P": 1}], ["2026-03-09", {"K": 1, "V": 1, "S": 1}], ["2026-03-16", {"V": 1}], ["2026-03-23", {}], ["2026-03-30", {"G": 1}], ["2026-04-06", {}], ["2026-04-13", {}], ["2026-04-20", {"S": 1}], ["2026-04-27", {}], ["2026-05-04", {"K": 1, "G": 1}], ["2026-05-11", {"V": 1, "P": 2}], ["2026-05-18", {"S": 2, "V": 1}], ["2026-05-25", {"P": 1}], ["2026-06-01", {"V": 1}], ["2026-06-08", {}], ["2026-06-15", {"G": 1}], ["2026-06-22", {"G": 1}], ["2026-06-29", {}], ["2026-07-06", {}], ["2026-07-13", {}], ["2026-07-20", {}], ["2026-07-27", {"V": 1}], ["2026-08-03", {"V": 1}], ["2026-08-10", {"S": 1}], ["2026-08-17", {"G": 1, "V": 1}], ["2026-08-24", {"V": 1, "E": 2}], ["2026-08-31", {"E": 2, "K": 1}], ["2026-09-07", {"S": 1, "V": 1, "P": 1}], ["2026-09-14", {"G": 1, "V": 2, "E": 1}], ["2026-09-21", {"K": 1, "U": 1, "M": 1, "V": 1}], ["2026-09-28", {"K": 1, "M": 1, "S": 1, "V": 1}], ["2026-10-05", {"G": 1, "N": 1}], ["2026-10-12", {"G": 1, "V": 2}], ["2026-10-19", {"N": 1}], ["2026-10-26", {"V": 1}], ["2026-11-02", {"N": 1, "P": 1}], ["2026-11-09", {"V": 1}], ["2026-11-16", {"K": 1}], ["2026-11-23", {"S": 1, "P": 1}], ["2026-11-30", {"P": 2, "S": 1, "V": 2, "M": 1, "N": 1}], ["2026-12-07", {}], ["2026-12-14", {"V": 1}]], "yearcats": {"2023": {"Bürgerservice & Bekanntmachungen": 8, "Stadtentwicklung & Projekte": 14, "Bürgermeister, Bilanz & Bürgertalks": 3, "Jugend, Soziales & Ehrenamt": 5, "Umwelt & Klima": 3, "Kultur, Feste & Tourismus": 5, "Verkehr & Baustellen": 3}, "2024": {"Jugend, Soziales & Ehrenamt": 3, "Stadtentwicklung & Projekte": 11, "Kultur, Feste & Tourismus": 2, "Bürgerservice & Bekanntmachungen": 6, "Bürgermeister, Bilanz & Bürgertalks": 4, "Verkehr & Baustellen": 2, "Umwelt & Klima": 5}, "2025": {"Umwelt & Klima": 3, "Bürgerservice & Bekanntmachungen": 13, "Kultur, Feste & Tourismus": 16, "Verkehr & Baustellen": 6, "Stadtentwicklung & Projekte": 3, "Jugend, Soziales & Ehrenamt": 3}, "2026": {"Verkehr & Baustellen": 24, "Bürgerservice & Bekanntmachungen": 10, "Bürgermeister, Bilanz & Bürgertalks": 4, "Stadtentwicklung & Projekte": 11, "Kultur, Feste & Tourismus": 6, "Jugend, Soziales & Ehrenamt": 8, "Energiekraftwerk": 5, "Umwelt & Klima": 1, "Nahversorgung (Tegut)": 4}}, "yearn": {"2020": 1, "2021": 3, "2022": 6, "2023": 41, "2024": 33, "2025": 44, "2026": 73}, "items": [{"d": "2026-01-20", "t": "Neubaustrecke Gelnhausen–Fulda: Planungsabschnitt Schlüchtern–Kalbach", "c": "Verkehr & Baustellen", "w": 90, "kw": 0, "mo": 0, "f": "2026/2026-01-20_Neubaustrecke_GelnhausenFulda_Planungsabschnitt_SchluechternKalbach.md"}, {"d": "2026-01-20", "t": "Ortsgerichtsschöffe/Ortsgerichtsschöffin gesucht", "c": "Bürgerservice & Bekanntmachungen", "w": 234, "kw": 0, "mo": 0, "f": "2026/2026-01-20_Ortsgerichtsschoeffe_Ortsgerichtsschoeffin_gesucht.md"}, {"d": "2026-01-22", "t": "„Ich stehe an der Seite der Bevölkerung“", "c": "Verkehr & Baustellen", "w": 690, "kw": 0, "mo": 5, "f": "2026/2026-01-22_Ich_stehe_an_der_Seite_der_Bevoelkerung.md"}, {"d": "2026-02-04", "t": "Haushaltsrede 2026 von Matthias Möller - Bürgermeister der Stadt Schlüchtern", "c": "Bürgermeister, Bilanz & Bürgertalks", "w": 9, "kw": 0, "mo": 0, "f": "2026/2026-02-04_Haushaltsrede_2026_von_Matthias_Moeller_Buergermeister_der_Stadt_Schluechtern.md"}, {"d": "2026-02-04", "t": "Viele Ideen beim Spaziergang durch Schlüchtern-West", "c": "Stadtentwicklung & Projekte", "w": 450, "kw": 0, "mo": 4, "f": "2026/2026-02-04_Viele_Ideen_beim_Spaziergang_durch_Schluechtern_West.md"}, {"d": "2026-02-09", "t": "„Wir haben geschafft, was viele für unmöglich gehalten haben“", "c": "Stadtentwicklung & Projekte", "w": 453, "kw": 0, "mo": 6, "f": "2026/2026-02-09_Wir_haben_geschafft_was_viele_fuer_unmoeglich_gehalten_haben.md"}, {"d": "2026-02-18", "t": "Verkehrsbeschränkungen in der Obertorstraße aufgrund von Breitbandausbau", "c": "Verkehr & Baustellen", "w": 74, "kw": 0, "mo": 0, "f": "2026/2026-02-18_Verkehrsbeschraenkungen_in_der_Obertorstrasse_aufgrund_von_Breitbandausbau.md"}, {"d": "2026-03-04", "t": "„Alle freuen sich darauf, hier einzuziehen“", "c": "Stadtentwicklung & Projekte", "w": 500, "kw": 0, "mo": 2, "f": "2026/2026-03-04_Alle_freuen_sich_darauf_hier_einzuziehen.md"}, {"d": "2026-03-11", "t": "„Drei starke Kommunen, die zusammenwachsen“", "c": "Kultur, Feste & Tourismus", "w": 706, "kw": 0, "mo": 5, "f": "2026/2026-03-11_Drei_starke_Kommunen_die_zusammenwachsen.md"}, {"d": "2026-03-12", "t": "Bahnstrecke im Kinzigtal von Hanau bis Fulda vom 27.03. - 13.04.2026 voll gesperrt", "c": "Verkehr & Baustellen", "w": 192, "kw": 0, "mo": 0, "f": "2026/2026-03-12_Bahnstrecke_im_Kinzigtal_von_Hanau_bis_Fulda_vom_27_03_13_04_2026_voll_gesperrt.md"}, {"d": "2026-03-13", "t": "FRIEDHÖFE IN STÄDTISCHER TRÄGERSCHAFT", "c": "Bürgerservice & Bekanntmachungen", "w": 52, "kw": 0, "mo": 0, "f": "2026/2026-03-13_FRIEDHOeFE_IN_STAeDTISCHER_TRAeGERSCHAFT.md"}, {"d": "2026-03-16", "t": "Baumaßnahme an der L 3329: Umleitungen zwischen Schlüchtern/Elm und dem Zementwerk", "c": "Verkehr & Baustellen", "w": 147, "kw": 0, "mo": 0, "f": "2026/2026-03-16_Baumassnahme_an_der_L_3329_Umleitungen_zwischen_Schluechtern_Elm_und_dem_Zementw.md"}, {"d": "2026-03-30", "t": "Sieben Unternehmen der Region zeigen ihre Ausbildungsvielfalt", "c": "Jugend, Soziales & Ehrenamt", "w": 382, "kw": 0, "mo": 0, "f": "2026/2026-03-30_Sieben_Unternehmen_der_Region_zeigen_ihre_Ausbildungsvielfalt.md"}, {"d": "2026-04-23", "t": "Der Urlaub naht: Ferienzeit ist Reisezeit! Sind Personalausweis und Pass noch gültig?", "c": "Bürgerservice & Bekanntmachungen", "w": 211, "kw": 0, "mo": 0, "f": "2026/2026-04-23_Der_Urlaub_naht_Ferienzeit_ist_Reisezeit_Sind_Personalausweis_und_Pass_noch_guel.md"}, {"d": "2026-05-04", "t": "Bergwinkel als Schaufenster der Integration", "c": "Kultur, Feste & Tourismus", "w": 426, "kw": 0, "mo": 3, "f": "2026/2026-05-04_Bergwinkel_als_Schaufenster_der_Integration.md"}, {"d": "2026-05-05", "t": "Schon am ersten Tag viel los - Soccerfeld und Pumptrack bis zum Kalten Markt geöffnet / Jugendcontainer geplant", "c": "Jugend, Soziales & Ehrenamt", "w": 267, "kw": 0, "mo": 2, "f": "2026/2026-05-05_Schon_am_ersten_Tag_viel_los_Soccerfeld_und_Pumptrack_bis_zum_Kalten_Markt_geoef.md"}, {"d": "2026-05-13", "t": "Baumaßnahme in der Kurfürstenstraße – Einschränkungen im Busverkehr ab dem 18. Mai 2026", "c": "Verkehr & Baustellen", "w": 107, "kw": 0, "mo": 0, "f": "2026/2026-05-13_Baumassnahme_in_der_Kurfuerstenstrasse_Einschraenkungen_im_Busverkehr_ab_dem_18.md"}, {"d": "2026-05-13", "t": "Das Neue Obertor füllt sich mit Leben", "c": "Stadtentwicklung & Projekte", "w": 659, "kw": 0, "mo": 3, "f": "2026/2026-05-13_Das_Neue_Obertor_fuellt_sich_mit_Leben.md"}, {"d": "2026-05-13", "t": "„Ein bedeutendes Bauprojekt über Schlüchterns Grenzen hinaus“", "c": "Stadtentwicklung & Projekte", "w": 529, "kw": 0, "mo": 3, "f": "2026/2026-05-13_Ein_bedeutendes_Bauprojekt_ueber_Schluechterns_Grenzen_hinaus.md"}, {"d": "2026-05-19", "t": "Pässe rechtzeitig beantragen", "c": "Bürgerservice & Bekanntmachungen", "w": 380, "kw": 0, "mo": 1, "f": "2026/2026-05-19_Paesse_rechtzeitig_beantragen.md"}, {"d": "2026-05-20", "t": "Gehwegsanierung und Erneuerung der Wasserleitung an der Hanauer Straße", "c": "Verkehr & Baustellen", "w": 252, "kw": 0, "mo": 0, "f": "2026/2026-05-20_Gehwegsanierung_und_Erneuerung_der_Wasserleitung_an_der_Hanauer_Strasse.md"}, {"d": "2026-05-22", "t": "Mobile Stühle auf allen städtischen Friedhöfen verfügbar", "c": "Bürgerservice & Bekanntmachungen", "w": 148, "kw": 0, "mo": 0, "f": "2026/2026-05-22_Mobile_Stuehle_auf_allen_staedtischen_Friedhoefen_verfuegbar.md"}, {"d": "2026-05-27", "t": "Jetzt wird geklettert, gespielt und geschaukelt", "c": "Stadtentwicklung & Projekte", "w": 432, "kw": 0, "mo": 3, "f": "2026/2026-05-27_Jetzt_wird_geklettert_gespielt_und_geschaukelt.md"}, {"d": "2026-06-02", "t": "Baumaßnahme auf der Hanauer Straße (L3329) – Beeinträchtigungen im Busverkehr ab 3. Juni", "c": "Verkehr & Baustellen", "w": 106, "kw": 0, "mo": 0, "f": "2026/2026-06-02_Baumassnahme_auf_der_Hanauer_Strasse_L3329_Beeintraechtigungen_im_Busverkehr_ab.md"}, {"d": "2026-06-16", "t": "Ein würdiger Rahmen für Sport und Ehrenamt", "c": "Jugend, Soziales & Ehrenamt", "w": 581, "kw": 0, "mo": 2, "f": "2026/2026-06-16_Ein_wuerdiger_Rahmen_fuer_Sport_und_Ehrenamt.md"}, {"d": "2026-06-23", "t": "„Feuerwehr ist keine Arbeit, sondern Berufung“", "c": "Jugend, Soziales & Ehrenamt", "w": 700, "kw": 0, "mo": 5, "f": "2026/2026-06-23_Feuerwehr_ist_keine_Arbeit_sondern_Berufung.md"}, {"d": "2026-07-29", "t": "Fahrgastinformation der KVG Main-Kinzig mbH", "c": "Verkehr & Baustellen", "w": 41, "kw": 0, "mo": 0, "f": "2026/2026-07-29_Fahrgastinformation_der_KVG_Main_Kinzig_mbH.md"}, {"d": "2026-08-03", "t": "Polizeischau 22.08.26 - Verkehrsbehinderungen", "c": "Verkehr & Baustellen", "w": 244, "kw": 0, "mo": 0, "f": "2026/2026-08-03_Polizeischau_22_08_26_Verkehrsbehinderungen.md"}, {"d": "2026-08-12", "t": "„Lassen Sie uns gemeinsam Wasser sparen“", "c": "Bürgerservice & Bekanntmachungen", "w": 254, "kw": 0, "mo": 3, "f": "2026/2026-08-12_Lassen_Sie_uns_gemeinsam_Wasser_sparen.md"}, {"d": "2026-08-17", "t": "Berufliche Perspektiven für psychisch kranke Menschen", "c": "Jugend, Soziales & Ehrenamt", "w": 463, "kw": 0, "mo": 3, "f": "2026/2026-08-17_Berufliche_Perspektiven_fuer_psychisch_kranke_Menschen.md"}, {"d": "2026-08-18", "t": "Polizeischau in Schlüchtern: Beeinträchtigungen im Busverkehr", "c": "Verkehr & Baustellen", "w": 83, "kw": 0, "mo": 0, "f": "2026/2026-08-18_Polizeischau_in_Schluechtern_Beeintraechtigungen_im_Busverkehr.md"}, {"d": "2026-08-25", "t": "Baumaßnahme zwischen Herolz und Sannerz: Einschränkungen auf der Buslinie 91", "c": "Verkehr & Baustellen", "w": 138, "kw": 0, "mo": 0, "f": "2026/2026-08-25_Baumassnahme_zwischen_Herolz_und_Sannerz_Einschraenkungen_auf_der_Buslinie_91.md"}, {"d": "2026-08-26", "t": "„Große Chance für Schlüchtern“", "c": "Energiekraftwerk", "w": 868, "kw": 16, "mo": 7, "f": "2026/2026-08-26_Grosse_Chance_fuer_Schluechtern.md"}, {"d": "2026-08-27", "t": "„Es profitieren beide Kommunen und unsere Region“", "c": "Energiekraftwerk", "w": 611, "kw": 19, "mo": 4, "f": "2026/2026-08-27_Es_profitieren_beide_Kommunen_und_unsere_Region.md"}, {"d": "2026-09-02", "t": "„Wollen die Menschen mitnehmen“", "c": "Energiekraftwerk", "w": 486, "kw": 11, "mo": 7, "f": "2026/2026-09-02_Wollen_die_Menschen_mitnehmen.md"}, {"d": "2026-09-04", "t": "Breite Unterstützung für Energiekraftwerk", "c": "Energiekraftwerk", "w": 737, "kw": 21, "mo": 5, "f": "2026/2026-09-04_Breite_Unterstuetzung_fuer_Energiekraftwerk.md"}, {"d": "2026-09-04", "t": "„Wir wollen Menschen zusammenbringen“", "c": "Kultur, Feste & Tourismus", "w": 372, "kw": 0, "mo": 2, "f": "2026/2026-09-04_Wir_wollen_Menschen_zusammenbringen.md"}, {"d": "2026-09-08", "t": "Abfallentsorgung soll verlässlicher werden", "c": "Bürgerservice & Bekanntmachungen", "w": 229, "kw": 0, "mo": 2, "f": "2026/2026-09-08_Abfallentsorgung_soll_verlaesslicher_werden.md"}, {"d": "2026-09-09", "t": "Kinzigtal Total: Einschränkungen im Busverkehr am 13. September", "c": "Verkehr & Baustellen", "w": 125, "kw": 0, "mo": 0, "f": "2026/2026-09-09_Kinzigtal_Total_Einschraenkungen_im_Busverkehr_am_13_September.md"}, {"d": "2026-09-10", "t": "Freie Fahrt auf dem neu gebauten R3", "c": "Stadtentwicklung & Projekte", "w": 453, "kw": 0, "mo": 2, "f": "2026/2026-09-10_Freie_Fahrt_auf_dem_neu_gebauten_R3.md"}, {"d": "2026-09-15", "t": "Viel Abwechslung und mehr als 135 Ausbildungsberufe", "c": "Jugend, Soziales & Ehrenamt", "w": 203, "kw": 0, "mo": 2, "f": "2026/2026-09-15_Viel_Abwechslung_und_mehr_als_135_Ausbildungsberufe.md"}, {"d": "2026-09-16", "t": "Gehwegerneuerung an der Hanauer Straße wird fortgesetzt", "c": "Verkehr & Baustellen", "w": 226, "kw": 0, "mo": 1, "f": "2026/2026-09-16_Gehwegerneuerung_an_der_Hanauer_Strasse_wird_fortgesetzt.md"}, {"d": "2026-09-16", "t": "Ortsdurchfahrt Elm noch bis Ende November vollgesperrt", "c": "Verkehr & Baustellen", "w": 146, "kw": 0, "mo": 2, "f": "2026/2026-09-16_Ortsdurchfahrt_Elm_noch_bis_Ende_November_vollgesperrt.md"}, {"d": "2026-09-17", "t": "„Der Anfang ist gemacht – jetzt müssen die nächsten Schritte folgen“", "c": "Energiekraftwerk", "w": 1823, "kw": 41, "mo": 3, "f": "2026/2026-09-17_Der_Anfang_ist_gemacht_jetzt_muessen_die_naechsten_Schritte_folgen.md"}, {"d": "2026-09-23", "t": "Buntes Wasser im Schlüchterner Freibad", "c": "Kultur, Feste & Tourismus", "w": 291, "kw": 0, "mo": 0, "f": "2026/2026-09-23_Buntes_Wasser_im_Schluechterner_Freibad.md"}, {"d": "2026-09-23", "t": "Eine Grünflächenpflege, die Artenvielfalt schützt", "c": "Umwelt & Klima", "w": 285, "kw": 0, "mo": 3, "f": "2026/2026-09-23_Eine_Gruenflaechenpflege_die_Artenvielfalt_schuetzt.md"}, {"d": "2026-09-23", "t": "„Ich hoffe auf viele Nachahmer“", "c": "Bürgermeister, Bilanz & Bürgertalks", "w": 305, "kw": 0, "mo": 5, "f": "2026/2026-09-23_Ich_hoffe_auf_viele_Nachahmer.md"}, {"d": "2026-09-25", "t": "Glasfaserarbeiten in Gomfritz: Einschränkungen auf der Buslinie 98", "c": "Verkehr & Baustellen", "w": 70, "kw": 0, "mo": 0, "f": "2026/2026-09-25_Glasfaserarbeiten_in_Gomfritz_Einschraenkungen_auf_der_Buslinie_98.md"}, {"d": "2026-09-29", "t": "Spiel, Spaß und Berufseinblicke für die ganze Familie", "c": "Kultur, Feste & Tourismus", "w": 434, "kw": 0, "mo": 3, "f": "2026/2026-09-29_Spiel_Spass_und_Berufseinblicke_fuer_die_ganze_Familie.md"}, {"d": "2026-10-01", "t": "„Die Stadtverwaltung treibt viele Projekte voran“", "c": "Bürgermeister, Bilanz & Bürgertalks", "w": 513, "kw": 1, "mo": 3, "f": "2026/2026-10-01_Die_Stadtverwaltung_treibt_viele_Projekte_voran.md"}, {"d": "2026-10-01", "t": "Vandalismus und Diebstahl auf dem Friedhof Innenstadt", "c": "Bürgerservice & Bekanntmachungen", "w": 105, "kw": 0, "mo": 0, "f": "2026/2026-10-01_Vandalismus_und_Diebstahl_auf_dem_Friedhof_Innenstadt.md"}, {"d": "2026-10-02", "t": "Umfangreiche Straßensperrungen und Verkehrsregelungen anlässlich des Kalten Marktes 2026", "c": "Verkehr & Baustellen", "w": 406, "kw": 0, "mo": 0, "f": "2026/2026-10-02_Umfangreiche_Strassensperrungen_und_Verkehrsregelungen_anlaesslich_des_Kalten_Ma.md"}, {"d": "2026-10-05", "t": "„Manche hatten direkt ihre Bewerbung dabei“", "c": "Jugend, Soziales & Ehrenamt", "w": 442, "kw": 0, "mo": 0, "f": "2026/2026-10-05_Manche_hatten_direkt_ihre_Bewerbung_dabei.md"}, {"d": "2026-10-06", "t": "Möller: Wir werden eine gute Lösung finden", "c": "Nahversorgung (Tegut)", "w": 445, "kw": 0, "mo": 7, "f": "2026/2026-10-06_Moeller_Wir_werden_eine_gute_Loesung_finden.md"}, {"d": "2026-10-12", "t": "„Die Arbeit zaubert Menschen ein Strahlen ins Gesicht“", "c": "Jugend, Soziales & Ehrenamt", "w": 571, "kw": 0, "mo": 0, "f": "2026/2026-10-12_Die_Arbeit_zaubert_Menschen_ein_Strahlen_ins_Gesicht.md"}, {"d": "2026-10-12", "t": "Infrastrukturmaßnahme in der Innenstadt", "c": "Verkehr & Baustellen", "w": 282, "kw": 0, "mo": 0, "f": "2026/2026-10-12_Infrastrukturmassnahme_in_der_Innenstadt.md"}, {"d": "2026-10-12", "t": "Korridorsanierung Fulda–Hanau: Zeitplan für 2027 bleibt unverändert", "c": "Verkehr & Baustellen", "w": 209, "kw": 0, "mo": 0, "f": "2026/2026-10-12_Korridorsanierung_FuldaHanau_Zeitplan_fuer_2027_bleibt_unveraendert.md"}, {"d": "2026-10-24", "t": "„Die Art, wie Migros kommuniziert, ist beschämend“", "c": "Nahversorgung (Tegut)", "w": 512, "kw": 0, "mo": 9, "f": "2026/2026-10-24_Die_Art_wie_Migros_kommuniziert_ist_beschaemend.md"}, {"d": "2026-10-29", "t": "Kalter Markt 2026: Änderungen im Busverkehr in Schlüchtern", "c": "Verkehr & Baustellen", "w": 272, "kw": 0, "mo": 0, "f": "2026/2026-10-29_Kalter_Markt_2026_Aenderungen_im_Busverkehr_in_Schluechtern.md"}, {"d": "2026-11-02", "t": "„Kühlen Kopf bewahren“", "c": "Nahversorgung (Tegut)", "w": 479, "kw": 0, "mo": 7, "f": "2026/2026-11-02_Kuehlen_Kopf_bewahren.md"}, {"d": "2026-11-06", "t": "„Füllen die Obertorstraße wieder mit Leben und Begegnungen“", "c": "Stadtentwicklung & Projekte", "w": 462, "kw": 0, "mo": 4, "f": "2026/2026-11-06_Fuellen_die_Obertorstrasse_wieder_mit_Leben_und_Begegnungen.md"}, {"d": "2026-11-11", "t": "L 3329: Bohrarbeiten an der Brücke über die Kinzig bei Schlüchtern", "c": "Verkehr & Baustellen", "w": 93, "kw": 0, "mo": 0, "f": "2026/2026-11-11_L_3329_Bohrarbeiten_an_der_Bruecke_ueber_die_Kinzig_bei_Schluechtern.md"}, {"d": "2026-11-17", "t": "Mehrere Hundert Gäste beim zweiten Wohnlust Wintermarkt in Schlüchtern", "c": "Kultur, Feste & Tourismus", "w": 417, "kw": 0, "mo": 1, "f": "2026/2026-11-17_Mehrere_Hundert_Gaeste_beim_zweiten_Wohnlust_Wintermarkt_in_Schluechtern.md"}, {"d": "2026-11-25", "t": "Vom Kannenbaum zum Tannenbaum – ein Ort des Erinnerns in der Weihnachtszeit", "c": "Bürgerservice & Bekanntmachungen", "w": 308, "kw": 0, "mo": 0, "f": "2026/2026-11-25_Vom_Kannenbaum_zum_Tannenbaum_ein_Ort_des_Erinnerns_in_der_Weihnachtszeit.md"}, {"d": "2026-11-25", "t": "Wie soll sich die Innenstadt entwickeln?", "c": "Stadtentwicklung & Projekte", "w": 308, "kw": 0, "mo": 4, "f": "2026/2026-11-25_Wie_soll_sich_die_Innenstadt_entwickeln.md"}, {"d": "2026-11-30", "t": "„Die Menschen wollen das schnelle Netz“", "c": "Stadtentwicklung & Projekte", "w": 480, "kw": 0, "mo": 2, "f": "2026/2026-11-30_Die_Menschen_wollen_das_schnelle_Netz.md"}, {"d": "2026-12-01", "t": "Ablesung der Wasseruhren 2026", "c": "Bürgerservice & Bekanntmachungen", "w": 142, "kw": 0, "mo": 1, "f": "2026/2026-12-01_Ablesung_der_Wasseruhren_2026.md"}, {"d": "2026-12-02", "t": "Gehwegerneuerung an der Hanauer Straße – Weiterer Bauablauf", "c": "Verkehr & Baustellen", "w": 147, "kw": 0, "mo": 0, "f": "2026/2026-12-02_Gehwegerneuerung_an_der_Hanauer_Strasse_Weiterer_Bauablauf.md"}, {"d": "2026-12-02", "t": "„Mehr als 50 Projekte für Schlüchtern umgesetzt“", "c": "Bürgermeister, Bilanz & Bürgertalks", "w": 1077, "kw": 0, "mo": 8, "f": "2026/2026-12-02_Mehr_als_50_Projekte_fuer_Schluechtern_umgesetzt.md"}, {"d": "2026-12-02", "t": "Neue Perspektiven für die Obertorstraße", "c": "Stadtentwicklung & Projekte", "w": 664, "kw": 0, "mo": 5, "f": "2026/2026-12-02_Neue_Perspektiven_fuer_die_Obertorstrasse.md"}, {"d": "2026-12-02", "t": "Verzögerungen an der L 3329 zwischen Schlüchtern/Elm und dem Zementwerk // Vollsperrung weiterhin notwendig", "c": "Verkehr & Baustellen", "w": 145, "kw": 0, "mo": 0, "f": "2026/2026-12-02_Verzoegerungen_an_der_L_3329_zwischen_Schluechtern_Elm_und_dem_Zementwerk_Vollsp.md"}, {"d": "2026-12-02", "t": "„Wir werden weiter für unsere Nahversorgung kämpfen“", "c": "Nahversorgung (Tegut)", "w": 611, "kw": 0, "mo": 4, "f": "2026/2026-12-02_Wir_werden_weiter_fuer_unsere_Nahversorgung_kaempfen.md"}, {"d": "2026-12-15", "t": "Verkehrsbeschränkungen in der Obertorstraße am 23. Dezember 2026", "c": "Verkehr & Baustellen", "w": 91, "kw": 0, "mo": 0, "f": "2026/2026-12-15_Verkehrsbeschraenkungen_in_der_Obertorstrasse_am_23_Dezember_2026.md"}], "cats": {"E": "Energiekraftwerk", "N": "Nahversorgung (Tegut)", "V": "Verkehr & Baustellen", "S": "Bürgerservice & Bekanntmachungen", "P": "Stadtentwicklung & Projekte", "K": "Kultur, Feste & Tourismus", "G": "Jugend, Soziales & Ehrenamt", "U": "Umwelt & Klima", "M": "Bürgermeister, Bilanz & Bürgertalks"}};
+const EVENTS = [
+  {d:'2026-08-26',who:'city',t:'Stadt kündigt Energiekraftwerk an („Große Chance für Schlüchtern“, 750 Mio. €)'},
+  {d:'2026-09-07',who:'svv',t:'Stadtverordnetenversammlung beschließt Prüfauftrag, 19 : 7 : 4'},
+  {d:'2026-09-17',who:'city',t:'Letzte Kraftwerk-Mitteilung der Stadt (Bürgerdialoge)'},
+  {d:'2026-09-22',who:'opp',t:'Aufruf zur Gründung einer Bürgerinitiative'},
+  {d:'2026-10-02',who:'opp',t:'Gründungstreffen der Bürgerinitiative'},
+  {d:'2026-11-17',who:'opp',t:'BI fordert Planungsstopp (Positionspapier)'},
+  {d:'2026-11-26',who:'opp',t:'BBB beantragt Akteneinsichtsausschuss zum Gaskraftwerk'},
+  {d:'2026-12-03',who:'opp',t:'BI bezweifelt Wirtschaftlichkeit'},
+  {d:'2026-12-14',who:'svv',t:'SVV: Gaskraftwerk-Kommission und Akteneinsicht auf der Tagesordnung'}];
+const VOICES = [
+  ['2026-08-26','Stadt','Für Rechenzentrum Birstein: Energiekraftwerk in Schlüchtern geplant'],
+  ['2026-08-27','Stadt','Schlüchtern rechnet mit hohen Einnahmen'],
+  ['2026-08-30','Grüne','Grüne lehnen fossiles „H₂-ready“-Kraftwerk ab'],
+  ['2026-08-31','Grüne','Ablehnung eines Prüfantrags durch die Grünen'],
+  ['2026-09-02','Stadt','Schlüchtern rechnet mit dauerhafter Win-Win-Situation'],
+  ['2026-09-03','BBB','BBB stellt 17 Fragen'],
+  ['2026-09-04','BUND','BUND: Erdgaskraftwerk könnte Desaster werden'],
+  ['2026-09-04','Stadt','Bürgermeister Möller schart Unterstützer um sich'],
+  ['2026-09-09','Grüne','Was bedeutet das für Schlüchtern und die Region?'],
+  ['2026-09-10','BBB','BBB-Fraktionschef Neuroth zerlegt Pläne'],
+  ['2026-09-10','ÖDP','ÖDP Main-Kinzig: Bedenken'],
+  ['2026-09-17','Grüne','300.000 Tonnen CO₂ pro Jahr?'],
+  ['2026-09-17','Stadt','So könnte das Energiekraftwerk aussehen'],
+  ['2026-09-22','BI','Widerstand formiert sich'],
+  ['2026-10-01','Stadt*','„Frag doch mal die Stadt“ (nur Erwähnung)'],
+  ['2026-11-17','BI','BI fordert Planungsstopp'],
+  ['2026-12-03','BI','BI bezweifelt Wirtschaftlichkeit']];
+const evCol = w => `var(${w==='city'?'--accent':w==='opp'?'--critic':'--muted'})`;
+const CATS = [
+  ['Energiekraftwerk','--c-kw'],['Nahversorgung (Tegut)','--c-tegut'],['Bürgermeister, Bilanz & Bürgertalks','--c-bm'],
+  ['Stadtentwicklung & Projekte','--c-projekt'],['Kultur, Feste & Tourismus','--c-kultur'],['Jugend, Soziales & Ehrenamt','--c-jugend'],
+  ['Umwelt & Klima','--c-umwelt'],['Bürgerservice & Bekanntmachungen','--c-service'],['Verkehr & Baustellen','--c-verkehr']];
+const col = n => `var(${(CATS.find(c=>c[0]===n)||[,'--muted'])[1]})`;
+const NS='http://www.w3.org/2000/svg';
+function svg(w,h){const s=document.createElementNS(NS,'svg');s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.setAttribute('role','img');return s}
+function el(p,tag,a,txt){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e}
+const dd = s => new Date(s+'T12:00:00');
+const fmt = s => s.slice(8,10)+'.'+s.slice(5,7)+'.';
+
+// legend
+document.getElementById('legend').innerHTML = CATS.map(([n,v])=>`<span><i style="background:var(${v})"></i>${n}</span>`).join('');
+
+// weekly chart
+(function(){
+  const W=920,H=320,L=34,R=8,T=52,B=34, weeks=DATA.weekly, n=weeks.length, bw=(W-L-R)/n, max=7;
+  const s=svg(W,H), y=v=>T+(H-T-B)*(1-v/max);
+  const x0=dd(weeks[0][0]), xd=d=>L+((dd(d)-x0)/864e5/7)*bw;
+  [['2025-12-29','2026-08-26','--shade-a','A'],['2026-08-26','2026-09-22','--shade-b','B'],['2026-09-22','2026-12-21','--shade-c','C']]
+   .forEach(([a,b,v,k])=>{el(s,'rect',{x:xd(a),y:T,width:xd(b)-xd(a),height:H-T-B,fill:`var(${v})`});
+     el(s,'text',{x:xd(a)+4,y:T+12,class:'lbl-strong'},'Phase '+k)});
+  for(let v=0;v<=max;v++){el(s,'line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:'var(--line)','stroke-width':v?0.6:1});
+    if(v%1===0)el(s,'text',{x:L-6,y:y(v)+4,'text-anchor':'end'},v)}
+  weeks.forEach(([wk,c],i)=>{let acc=0;
+    CATS.slice().reverse().forEach(([name])=>{const k=c[Object.keys(DATA.cats).find(k=>DATA.cats[k]===name)]||0;
+      if(!k)return; el(s,'rect',{x:L+i*bw+1,y:y(acc+k),width:bw-2,height:y(acc)-y(acc+k),fill:col(name)}).appendChild(document.createElementNS(NS,'title')).textContent=`Woche ab ${fmt(wk)}: ${k}× ${name}`; acc+=k});
+  });
+  ['2026-01-05','2026-03-02','2026-05-04','2026-07-06','2026-09-07','2026-11-02'].forEach(d=>{
+    const m=['Jan','Feb','Mär','Apr','Mai','Jun','Jul','Aug','Sep','Okt','Nov','Dez'][+d.slice(5,7)-1];
+    el(s,'text',{x:xd(d),y:H-B+16},m)});
+  let lastX=-99,row=0;
+  EVENTS.forEach((e,i)=>{const x=xd(e.d);
+    row = (x-lastX<18)? 1-row : 0; lastX=x; const cy=row?32:13;
+    el(s,'line',{x1:x,x2:x,y1:cy+8,y2:H-B,stroke:evCol(e.who),'stroke-width':1.2,'stroke-dasharray':'3 2'});
+    el(s,'circle',{cx:x,cy,r:8,fill:evCol(e.who)});
+    el(s,'text',{x,y:cy+3.5,'text-anchor':'middle',style:'fill:var(--bg);font-size:10px;font-weight:500'},i+1);
+  });
+  document.getElementById('weekly').appendChild(s);
+  document.getElementById('events').innerHTML=EVENTS.map((e,i)=>`<li><span class="n ${e.who}">${i+1}</span><span><b>${fmt(e.d)}</b> ${e.t}</span></li>`).join('');
+})();
+
+const P = Object.fromEntries(DATA.phases.map(p=>[p.k,p]));
+
+// rate comparison: grouped horizontal bars
+(function(){
+  const rows=[['A','A0','Jan – 25. Aug'],['B','B0','26. Aug – 21. Sep'],['C','C0','22. Sep – 15. Dez']];
+  const W=460,H=200,L=118,R=40,T=10,rowH=60,max=3.5, x=v=>L+(W-L-R)*v/max;
+  const s=svg(W,H);
+  [0,1,2,3].forEach(v=>{el(s,'line',{x1:x(v),x2:x(v),y1:T,y2:T+rowH*3,stroke:'var(--line)'});el(s,'text',{x:x(v),y:T+rowH*3+14,'text-anchor':'middle'},v)});
+  rows.forEach(([a,b,lab],i)=>{const y0=T+i*rowH+8;
+    el(s,'text',{x:0,y:y0+16,class:'lbl-strong'},lab);
+    [[P[a],'2026','var(--accent)',0],[P[b],'2025','var(--line)',22]].forEach(([p,yr,f,off])=>{
+      el(s,'rect',{x:L,y:y0+off,width:x(p.perweek)-L,height:18,fill:f});
+      el(s,'text',{x:x(p.perweek)+5,y:y0+off+13,class:off?'':'lbl-strong'},String(p.perweek).replace('.',','));
+      el(s,'text',{x:L-6,y:y0+off+13,'text-anchor':'end'},yr);
+    });
+  });
+  el(s,'text',{x:x(3.5),y:T+rowH*3+28,'text-anchor':'end'},'Mitteilungen pro Woche');
+  s.style.minWidth='360px'; document.getElementById('rate').appendChild(s);
+})();
+
+// mix per phase: 100% stacked bars
+(function(){
+  const W=460,H=200,L=70,R=8,T=10,bh=34,gap=22;
+  const s=svg(W,H), ph=[['A','Phase A'],['B','Phase B'],['C','Phase C']];
+  ph.forEach(([k,lab],i)=>{const p=P[k],y=T+i*(bh+gap);let acc=0;
+    el(s,'text',{x:0,y:y+15,class:'lbl-strong'},lab); el(s,'text',{x:0,y:y+29},`n = ${p.n}`);
+    CATS.forEach(([name])=>{const v=p.cats[name]||0;if(!v)return;const w=(W-L-R)*v/p.n;
+      const r=el(s,'rect',{x:L+acc,y,width:Math.max(w-1,0.5),height:bh,fill:col(name)});
+      el(r,'title',{},`${name}: ${v} von ${p.n}`);
+      if(w>22)el(s,'text',{x:L+acc+w/2,y:y+bh/2+4,'text-anchor':'middle',style:'fill:var(--bg);font-weight:500'},v);
+      acc+=w});
+  });
+  s.style.minWidth='360px'; document.getElementById('mix').appendChild(s);
+})();
+
+// voices
+(function(){
+  const W=920,H=170,L=70,R=16,T=20,a=dd('2026-08-20'),b=dd('2026-12-15'),x=d=>L+(W-L-R)*(dd(d)-a)/(b-a);
+  const s=svg(W,H), rows=[['Stadt',50,'--accent'],['Kritik',115,'--critic']];
+  rows.forEach(([lab,y])=>{el(s,'line',{x1:L,x2:W-R,y1:y,y2:y,stroke:'var(--line)'});el(s,'text',{x:0,y:y+4,class:'lbl-strong'},lab)});
+  el(s,'text',{x:0,y:132},'Parteien, BUND,'); el(s,'text',{x:0,y:145},'BI');
+  ['2026-09-01','2026-10-01','2026-11-01','2026-12-01'].forEach(d=>{el(s,'line',{x1:x(d),x2:x(d),y1:T,y2:H-20,stroke:'var(--line)','stroke-dasharray':'2 3'});
+    el(s,'text',{x:x(d)+3,y:H-6},['Sep','Okt','Nov','Dez'][+d.slice(5,7)-9])});
+  const seen={};
+  VOICES.forEach(([d,who,t])=>{const city=who.startsWith('Stadt'),y0=city?50:115,k=d+city;seen[k]=(seen[k]||0)+1;
+    const y=y0+(seen[k]-1)*-14, c=el(s,'circle',{cx:x(d),cy:y,r:6,fill:who==='Stadt*'?'var(--surface)':`var(${city?'--accent':'--critic'})`,stroke:`var(${city?'--accent':'--critic'})`,'stroke-width':2});
+    el(c,'title',{},`${fmt(d)} ${who.replace('*','')}: ${t}`)});
+  el(s,'line',{x1:x('2026-09-22'),x2:x('2026-09-22'),y1:T-6,y2:H-20,stroke:'var(--critic)','stroke-width':1.2});
+  el(s,'text',{x:x('2026-09-22')+5,y:T+2},'BI-Aufruf 22.09.');
+  el(s,'text',{x:x('2026-10-20'),y:62},'seit 01.10. keine Stadt-Beiträge zum Kraftwerk');
+  document.getElementById('voices').appendChild(s);
+})();
+
+// monthly 2023–2026
+(function(){
+  const m=DATA.monthly,W=920,H=220,L=30,R=8,T=14,B=34,max=16,bw=(W-L-R)/m.length,y=v=>T+(H-T-B)*(1-v/max);
+  const s=svg(W,H);
+  [0,4,8,12,16].forEach(v=>{el(s,'line',{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:'var(--line)'});el(s,'text',{x:L-6,y:y(v)+4,'text-anchor':'end'},v)});
+  m.forEach(([mo,v],i)=>{const kw=mo==='2026-08'||mo==='2026-09';
+    const r=el(s,'rect',{x:L+i*bw+1.5,y:y(v),width:bw-3,height:y(0)-y(v),fill:mo>='2026-09'?'var(--critic)':mo>='2026'?'var(--accent)':'var(--c-verkehr)'});
+    el(r,'title',{},`${mo}: ${v}`);
+    if(mo.endsWith('-01')){el(s,'text',{x:L+i*bw+2,y:H-B+16,class:'lbl-strong'},mo.slice(0,4));el(s,'line',{x1:L+i*bw,x2:L+i*bw,y1:T,y2:H-B+4,stroke:'var(--line)'})}
+    if(v>=9)el(s,'text',{x:L+i*bw+bw/2,y:y(v)-4,'text-anchor':'middle'},v)});
+  document.getElementById('monthly').appendChild(s);
+})();
+
+// years by category
+(function(){
+  const yrs=['2023','2024','2025','2026'],W=920,H=170,L=46,R=40,T=6,bh=28,gap=10,max=75,x=v=>L+(W-L-R)*v/max;
+  const s=svg(W,H);
+  yrs.forEach((yr,i)=>{const c=DATA.yearcats[yr],y=T+i*(bh+gap);let acc=0;
+    el(s,'text',{x:0,y:y+19,class:'lbl-strong'},yr);
+    CATS.forEach(([name])=>{const v=c[name]||0;if(!v)return;const r=el(s,'rect',{x:x(acc),y,width:x(acc+v)-x(acc)-1,height:bh,fill:col(name)});
+      el(r,'title',{},`${yr} · ${name}: ${v}`); if(x(acc+v)-x(acc)>18)el(s,'text',{x:(x(acc)+x(acc+v))/2,y:y+18,'text-anchor':'middle',style:'fill:var(--bg)'},v); acc+=v});
+    el(s,'text',{x:x(acc)+6,y:y+19},DATA.yearn[yr])});
+  document.getElementById('years').appendChild(s);
+})();
+
+// table + filters
+(function(){
+  const tb=document.getElementById('rows'),fl=document.getElementById('filters');let cur='Alle';
+  const counts={};DATA.items.forEach(i=>counts[i.c]=(counts[i.c]||0)+1);
+  const opts=['Alle',...CATS.map(c=>c[0]).filter(n=>counts[n])];
+  fl.innerHTML=opts.map(o=>`<button type="button" id="f-${opts.indexOf(o)}" aria-pressed="${o==='Alle'}" data-c="${o}">${o} <span class="meta">${o==='Alle'?DATA.items.length:counts[o]}</span></button>`).join('');
+  const esc=t=>t.replace(/[&<>"]/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+  function draw(){tb.innerHTML=DATA.items.slice().reverse().filter(i=>cur==='Alle'||i.c===cur).map(i=>
+    `<tr class="${i.kw?'kw':''}"><td class="meta">${fmt(i.d)}${i.d.slice(2,4)}</td><td>${esc(i.t)}</td><td><span class="chip"><i style="background:${col(i.c)}"></i>${i.c}</span></td><td class="num">${i.w}</td></tr>`).join('')}
+  fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;
+    fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+  draw();
+})();
+</script>
+
+</body></html>
